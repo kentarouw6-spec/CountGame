@@ -1,0 +1,20 @@
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>カウントゲーム</title>
+    <link rel="stylesheet" href="./CountGame.css">
+</head>
+<body>
+    <h1>カウントゲーム</h1>
+    <p class="info">player1とplayer2が交互にカウントアップします。<br>
+       カウントアップして20になったプレイヤーが負けです。<br>
+       カウントアップは一人最大3回です。</p>
+    <p id="count" class="count">0</p>
+    <p id="player" class="player">player1のターン</p>
+<div class="input">
+    <input type="button" id="player1" value="player1" class="player1">
+    <input type="button" id="change" value="交代" class="change">
+    <input type="button" id="player2" value="player2" class="player2">
+</div>
+<script src="CountGame.js"></script>
+</body>

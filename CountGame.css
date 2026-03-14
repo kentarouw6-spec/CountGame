@@ -1,0 +1,50 @@
+h1{
+    text-align: center;
+    font-size: 50px;
+    background-color: red;
+    color: white;
+}
+.info{
+    text-align: center;
+    font-size: 15px;
+    background-color: white;;
+    color: black;
+}
+.count{
+    text-align: center;
+    font-size: 70px;
+    background-color: white;;
+    color: black;
+}
+.player{
+    text-align: center;
+    font-size: 20px;
+    background-color: black;
+    color: white;
+}
+
+.input {
+    text-align: center;
+}
+
+input {
+    width: 100px;
+    height: 100px;
+    border-radius: 25%;
+    font-size: 18px;
+}
+input:hover {
+    opacity: 0.5;
+}
+.player1 {
+    background-color: black;
+    color: white;
+}
+.player2 {
+    background-color: white;
+    color: blackl
+    }
+.change {
+    background-color: rgba(255, 179, 0, 0.607);
+    color: black;
+}
